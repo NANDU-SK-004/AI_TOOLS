@@ -67,3 +67,5 @@ A curated collection of AI tools, and practical use cases explored through the A
 
 ---
 **DSIN — Doing Something Instead of Nothing 🚀**
+
+Will do
